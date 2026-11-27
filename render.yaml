@@ -1,0 +1,11 @@
+# Render Blueprint: a free static site, served straight from this repository.
+services:
+  - type: web
+    name: keepwell-site
+    runtime: static
+    staticPublishPath: .
+    buildCommand: ""
+    headers:
+      - path: /*
+        name: X-Robots-Tag
+        value: noindex, nofollow

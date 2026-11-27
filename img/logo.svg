@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Keepwell">
+  <defs><linearGradient id="kw-bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1677D2"/>
+    <stop offset="1" stop-color="#084C98"/></linearGradient></defs>
+  <rect width="100" height="100" rx="22" fill="url(#kw-bg)"/>
+  <polyline points="20,50 50,23 80,50" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="29" y="45" width="42" height="34" rx="6" fill="#FFFFFF"/>
+  <circle cx="59" cy="56" r="5" fill="#F5B841"/>
+  <polygon points="33,75 45,59 53,68 59,62 67,75" fill="#0B5CB0" stroke="#0B5CB0" stroke-width="2" stroke-linejoin="round"/>
+</svg>
